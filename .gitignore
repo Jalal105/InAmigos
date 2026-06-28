@@ -1,0 +1,10 @@
+# Environment variables
+.env
+.env.*
+
+# Keep example env files tracked
+!.env.example
+
+# Project-specific env files
+client/.env
+server/.env
